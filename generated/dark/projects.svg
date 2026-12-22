@@ -12,11 +12,11 @@ text{font-family:ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,mon
 </style>
 <rect x="0.5" y="0.5" width="839" height="305" rx="10" fill="#0a0a0b" stroke="#1d1d20"/>
 
-<g class="fade" style="animation-delay:0.00s"><rect x="28" y="28" width="10" height="10" rx="1.5" fill="#ff2b3a"/><text x="46" y="38" font-size="15" font-weight="700" fill="#ededed">projects</text><text x="131.2" y="38" font-size="12.5" fill="#7d8590">gh repo list --pinned</text></g>
+<g class="fade" style="animation-delay:0.00s"><rect x="28" y="28" width="10" height="10" rx="1.5" fill="#2fe28a"/><text x="46" y="38" font-size="15" font-weight="700" fill="#ededed">projects</text><text x="131.2" y="38" font-size="12.5" fill="#7d8590">gh repo list --pinned</text></g>
 <g class="fade" style="animation-delay:0.30s">
 <rect x="28.0" y="58" width="382.0" height="104" rx="8" fill="none" stroke="#1d1d20"/>
 <rect x="42.0" y="72" width="10" height="12" rx="1.5" fill="none" stroke="#7d8590"/>
-<text x="60.0" y="83" font-size="13.5" font-weight="700" fill="#ff2b3a">stopping-distance-calculator</text>
+<text x="60.0" y="83" font-size="13.5" font-weight="700" fill="#2fe28a">stopping-distance-calculator</text>
 <text x="396.0" y="82" font-size="10" fill="#7d8590" text-anchor="end">Public</text>
 <text x="42.0" y="106" font-size="11.5" fill="#ededed">Python command-line tool that checks whether a</text>
 <text x="42.0" y="122" font-size="11.5" fill="#ededed">vehicle can stop before a pedestrian in dry, wet and</text>
@@ -26,7 +26,7 @@ text{font-family:ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,mon
 <g class="fade" style="animation-delay:0.45s">
 <rect x="430.0" y="58" width="382.0" height="104" rx="8" fill="none" stroke="#1d1d20"/>
 <rect x="444.0" y="72" width="10" height="12" rx="1.5" fill="none" stroke="#7d8590"/>
-<text x="462.0" y="83" font-size="13.5" font-weight="700" fill="#ff2b3a">doctor-therapist-coach</text>
+<text x="462.0" y="83" font-size="13.5" font-weight="700" fill="#2fe28a">doctor-therapist-coach</text>
 <text x="798.0" y="82" font-size="10" fill="#7d8590" text-anchor="end">Public</text>
 <text x="444.0" y="106" font-size="11.5" fill="#ededed">Website built for three real clients in a college</text>
 <text x="444.0" y="122" font-size="11.5" fill="#ededed">hackathon, using HTML and CSS.</text>
@@ -36,7 +36,7 @@ text{font-family:ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,mon
 <g class="fade" style="animation-delay:0.60s">
 <rect x="28.0" y="178" width="382.0" height="104" rx="8" fill="none" stroke="#1d1d20"/>
 <rect x="42.0" y="192" width="10" height="12" rx="1.5" fill="none" stroke="#7d8590"/>
-<text x="60.0" y="203" font-size="13.5" font-weight="700" fill="#ff2b3a">Digital_Portfolio</text>
+<text x="60.0" y="203" font-size="13.5" font-weight="700" fill="#2fe28a">Digital_Portfolio</text>
 <text x="396.0" y="202" font-size="10" fill="#7d8590" text-anchor="end">Public</text>
 <text x="42.0" y="226" font-size="11.5" fill="#ededed">Source code for my multi-page portfolio site, built</text>
 <text x="42.0" y="242" font-size="11.5" fill="#ededed">with HTML and CSS</text>
@@ -46,7 +46,7 @@ text{font-family:ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,mon
 <g class="fade" style="animation-delay:0.75s">
 <rect x="430.0" y="178" width="382.0" height="104" rx="8" fill="none" stroke="#1d1d20"/>
 <rect x="444.0" y="192" width="10" height="12" rx="1.5" fill="none" stroke="#7d8590"/>
-<text x="462.0" y="203" font-size="13.5" font-weight="700" fill="#ff2b3a">Hangman</text>
+<text x="462.0" y="203" font-size="13.5" font-weight="700" fill="#2fe28a">Hangman</text>
 <text x="798.0" y="202" font-size="10" fill="#7d8590" text-anchor="end">Public</text>
 <text x="444.0" y="226" font-size="11.5" fill="#ededed">Hangman is a popular, funny, yet very grim game</text>
 <text x="444.0" y="242" font-size="11.5" fill="#ededed">created in python. A cruel computer hides a word from</text>

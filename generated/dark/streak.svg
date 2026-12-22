@@ -12,7 +12,7 @@ text{font-family:ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,mon
 </style>
 <rect x="0.5" y="0.5" width="839" height="209" rx="10" fill="#0a0a0b" stroke="#1d1d20"/>
 
-<g class="fade" style="animation-delay:0.00s"><rect x="28" y="28" width="10" height="10" rx="1.5" fill="#ff2b3a"/><text x="46" y="38" font-size="15" font-weight="700" fill="#ededed">streak</text><text x="112.4" y="38" font-size="12.5" fill="#7d8590">git log --since=&#x27;1 year ago&#x27; --oneline | wc -l <tspan fill="#ededed">170</tspan></text></g>
+<g class="fade" style="animation-delay:0.00s"><rect x="28" y="28" width="10" height="10" rx="1.5" fill="#2fe28a"/><text x="46" y="38" font-size="15" font-weight="700" fill="#ededed">streak</text><text x="112.4" y="38" font-size="12.5" fill="#7d8590">git log --since=&#x27;1 year ago&#x27; --oneline | wc -l <tspan fill="#ededed">173</tspan></text></g>
 <rect class="pop" style="animation-delay:0.20s" x="60" y="78" width="9" height="9" rx="2" fill="#161618"/>
 <text x="60" y="70" font-size="10" fill="#7d8590">Dec</text>
 <rect class="pop" style="animation-delay:0.20s" x="60" y="89" width="9" height="9" rx="2" fill="#161618"/>
@@ -128,8 +128,8 @@ text{font-family:ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,mon
 <rect class="pop" style="animation-delay:0.57s" x="225" y="100" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:0.57s" x="225" y="111" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:0.57s" x="225" y="122" width="9" height="9" rx="2" fill="#161618"/>
-<rect class="pop" style="animation-delay:0.57s" x="225" y="133" width="9" height="9" rx="2" fill="#4a0d12"/>
-<rect class="pop" style="animation-delay:0.57s" x="225" y="144" width="9" height="9" rx="2" fill="#cf1424"/>
+<rect class="pop" style="animation-delay:0.57s" x="225" y="133" width="9" height="9" rx="2" fill="#0c3b26"/>
+<rect class="pop" style="animation-delay:0.57s" x="225" y="144" width="9" height="9" rx="2" fill="#1a9e5c"/>
 <rect class="pop" style="animation-delay:0.60s" x="236" y="78" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:0.60s" x="236" y="89" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:0.60s" x="236" y="100" width="9" height="9" rx="2" fill="#161618"/>
@@ -142,13 +142,13 @@ text{font-family:ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,mon
 <rect class="pop" style="animation-delay:0.62s" x="247" y="100" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:0.62s" x="247" y="111" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:0.62s" x="247" y="122" width="9" height="9" rx="2" fill="#161618"/>
-<rect class="pop" style="animation-delay:0.62s" x="247" y="133" width="9" height="9" rx="2" fill="#4a0d12"/>
+<rect class="pop" style="animation-delay:0.62s" x="247" y="133" width="9" height="9" rx="2" fill="#0c3b26"/>
 <rect class="pop" style="animation-delay:0.62s" x="247" y="144" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:0.65s" x="258" y="78" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:0.65s" x="258" y="89" width="9" height="9" rx="2" fill="#161618"/>
-<rect class="pop" style="animation-delay:0.65s" x="258" y="100" width="9" height="9" rx="2" fill="#8a1019"/>
-<rect class="pop" style="animation-delay:0.65s" x="258" y="111" width="9" height="9" rx="2" fill="#4a0d12"/>
-<rect class="pop" style="animation-delay:0.65s" x="258" y="122" width="9" height="9" rx="2" fill="#4a0d12"/>
+<rect class="pop" style="animation-delay:0.65s" x="258" y="100" width="9" height="9" rx="2" fill="#11663f"/>
+<rect class="pop" style="animation-delay:0.65s" x="258" y="111" width="9" height="9" rx="2" fill="#0c3b26"/>
+<rect class="pop" style="animation-delay:0.65s" x="258" y="122" width="9" height="9" rx="2" fill="#0c3b26"/>
 <rect class="pop" style="animation-delay:0.65s" x="258" y="133" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:0.65s" x="258" y="144" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:0.68s" x="269" y="78" width="9" height="9" rx="2" fill="#161618"/>
@@ -174,24 +174,24 @@ text{font-family:ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,mon
 <rect class="pop" style="animation-delay:0.73s" x="291" y="133" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:0.73s" x="291" y="144" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:0.75s" x="302" y="78" width="9" height="9" rx="2" fill="#161618"/>
-<rect class="pop" style="animation-delay:0.75s" x="302" y="89" width="9" height="9" rx="2" fill="#4a0d12"/>
-<rect class="pop" style="animation-delay:0.75s" x="302" y="100" width="9" height="9" rx="2" fill="#8a1019"/>
+<rect class="pop" style="animation-delay:0.75s" x="302" y="89" width="9" height="9" rx="2" fill="#0c3b26"/>
+<rect class="pop" style="animation-delay:0.75s" x="302" y="100" width="9" height="9" rx="2" fill="#11663f"/>
 <rect class="pop" style="animation-delay:0.75s" x="302" y="111" width="9" height="9" rx="2" fill="#161618"/>
-<rect class="pop" style="animation-delay:0.75s" x="302" y="122" width="9" height="9" rx="2" fill="#8a1019"/>
+<rect class="pop" style="animation-delay:0.75s" x="302" y="122" width="9" height="9" rx="2" fill="#11663f"/>
 <rect class="pop" style="animation-delay:0.75s" x="302" y="133" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:0.75s" x="302" y="144" width="9" height="9" rx="2" fill="#161618"/>
-<rect class="pop" style="animation-delay:0.78s" x="313" y="78" width="9" height="9" rx="2" fill="#8a1019"/>
-<rect class="pop" style="animation-delay:0.78s" x="313" y="89" width="9" height="9" rx="2" fill="#8a1019"/>
+<rect class="pop" style="animation-delay:0.78s" x="313" y="78" width="9" height="9" rx="2" fill="#11663f"/>
+<rect class="pop" style="animation-delay:0.78s" x="313" y="89" width="9" height="9" rx="2" fill="#11663f"/>
 <rect class="pop" style="animation-delay:0.78s" x="313" y="100" width="9" height="9" rx="2" fill="#161618"/>
-<rect class="pop" style="animation-delay:0.78s" x="313" y="111" width="9" height="9" rx="2" fill="#4a0d12"/>
+<rect class="pop" style="animation-delay:0.78s" x="313" y="111" width="9" height="9" rx="2" fill="#0c3b26"/>
 <rect class="pop" style="animation-delay:0.78s" x="313" y="122" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:0.78s" x="313" y="133" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:0.78s" x="313" y="144" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:0.80s" x="324" y="78" width="9" height="9" rx="2" fill="#161618"/>
 <text x="324" y="70" font-size="10" fill="#7d8590">Jun</text>
 <rect class="pop" style="animation-delay:0.80s" x="324" y="89" width="9" height="9" rx="2" fill="#161618"/>
-<rect class="pop" style="animation-delay:0.80s" x="324" y="100" width="9" height="9" rx="2" fill="#4a0d12"/>
-<rect class="pop" style="animation-delay:0.80s" x="324" y="111" width="9" height="9" rx="2" fill="#8a1019"/>
+<rect class="pop" style="animation-delay:0.80s" x="324" y="100" width="9" height="9" rx="2" fill="#0c3b26"/>
+<rect class="pop" style="animation-delay:0.80s" x="324" y="111" width="9" height="9" rx="2" fill="#11663f"/>
 <rect class="pop" style="animation-delay:0.80s" x="324" y="122" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:0.80s" x="324" y="133" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:0.80s" x="324" y="144" width="9" height="9" rx="2" fill="#161618"/>
@@ -201,7 +201,7 @@ text{font-family:ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,mon
 <rect class="pop" style="animation-delay:0.82s" x="335" y="111" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:0.82s" x="335" y="122" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:0.82s" x="335" y="133" width="9" height="9" rx="2" fill="#161618"/>
-<rect class="pop" style="animation-delay:0.82s" x="335" y="144" width="9" height="9" rx="2" fill="#4a0d12"/>
+<rect class="pop" style="animation-delay:0.82s" x="335" y="144" width="9" height="9" rx="2" fill="#0c3b26"/>
 <rect class="pop" style="animation-delay:0.85s" x="346" y="78" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:0.85s" x="346" y="89" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:0.85s" x="346" y="100" width="9" height="9" rx="2" fill="#161618"/>
@@ -235,7 +235,7 @@ text{font-family:ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,mon
 <rect class="pop" style="animation-delay:0.95s" x="390" y="89" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:0.95s" x="390" y="100" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:0.95s" x="390" y="111" width="9" height="9" rx="2" fill="#161618"/>
-<rect class="pop" style="animation-delay:0.95s" x="390" y="122" width="9" height="9" rx="2" fill="#8a1019"/>
+<rect class="pop" style="animation-delay:0.95s" x="390" y="122" width="9" height="9" rx="2" fill="#11663f"/>
 <rect class="pop" style="animation-delay:0.95s" x="390" y="133" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:0.95s" x="390" y="144" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:0.98s" x="401" y="78" width="9" height="9" rx="2" fill="#161618"/>
@@ -316,7 +316,7 @@ text{font-family:ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,mon
 <rect class="pop" style="animation-delay:1.23s" x="511" y="100" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:1.23s" x="511" y="111" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:1.23s" x="511" y="122" width="9" height="9" rx="2" fill="#161618"/>
-<rect class="pop" style="animation-delay:1.23s" x="511" y="133" width="9" height="9" rx="2" fill="#cf1424"/>
+<rect class="pop" style="animation-delay:1.23s" x="511" y="133" width="9" height="9" rx="2" fill="#1a9e5c"/>
 <rect class="pop" style="animation-delay:1.23s" x="511" y="144" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:1.25s" x="522" y="78" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:1.25s" x="522" y="89" width="9" height="9" rx="2" fill="#161618"/>
@@ -331,23 +331,23 @@ text{font-family:ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,mon
 <rect class="pop" style="animation-delay:1.27s" x="533" y="111" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:1.27s" x="533" y="122" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:1.27s" x="533" y="133" width="9" height="9" rx="2" fill="#161618"/>
-<rect class="pop" style="animation-delay:1.27s" x="533" y="144" width="9" height="9" rx="2" fill="#8a1019"/>
-<rect class="pop" style="animation-delay:1.30s" x="544" y="78" width="9" height="9" rx="2" fill="#8a1019"/>
-<rect class="pop" style="animation-delay:1.30s" x="544" y="89" width="9" height="9" rx="2" fill="#4a0d12"/>
+<rect class="pop" style="animation-delay:1.27s" x="533" y="144" width="9" height="9" rx="2" fill="#11663f"/>
+<rect class="pop" style="animation-delay:1.30s" x="544" y="78" width="9" height="9" rx="2" fill="#11663f"/>
+<rect class="pop" style="animation-delay:1.30s" x="544" y="89" width="9" height="9" rx="2" fill="#0c3b26"/>
 <rect class="pop" style="animation-delay:1.30s" x="544" y="100" width="9" height="9" rx="2" fill="#161618"/>
-<rect class="pop" style="animation-delay:1.30s" x="544" y="111" width="9" height="9" rx="2" fill="#8a1019"/>
+<rect class="pop" style="animation-delay:1.30s" x="544" y="111" width="9" height="9" rx="2" fill="#11663f"/>
 <rect class="pop" style="animation-delay:1.30s" x="544" y="122" width="9" height="9" rx="2" fill="#161618"/>
-<rect class="pop" style="animation-delay:1.30s" x="544" y="133" width="9" height="9" rx="2" fill="#4a0d12"/>
+<rect class="pop" style="animation-delay:1.30s" x="544" y="133" width="9" height="9" rx="2" fill="#0c3b26"/>
 <rect class="pop" style="animation-delay:1.30s" x="544" y="144" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:1.32s" x="555" y="78" width="9" height="9" rx="2" fill="#161618"/>
 <text x="555" y="70" font-size="10" fill="#7d8590">Nov</text>
 <rect class="pop" style="animation-delay:1.32s" x="555" y="89" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:1.32s" x="555" y="100" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:1.32s" x="555" y="111" width="9" height="9" rx="2" fill="#161618"/>
-<rect class="pop" style="animation-delay:1.32s" x="555" y="122" width="9" height="9" rx="2" fill="#ff2b3a"/>
-<rect class="pop" style="animation-delay:1.32s" x="555" y="133" width="9" height="9" rx="2" fill="#8a1019"/>
-<rect class="pop" style="animation-delay:1.32s" x="555" y="144" width="9" height="9" rx="2" fill="#4a0d12"/>
-<rect class="pop" style="animation-delay:1.35s" x="566" y="78" width="9" height="9" rx="2" fill="#8a1019"/>
+<rect class="pop" style="animation-delay:1.32s" x="555" y="122" width="9" height="9" rx="2" fill="#2fe28a"/>
+<rect class="pop" style="animation-delay:1.32s" x="555" y="133" width="9" height="9" rx="2" fill="#11663f"/>
+<rect class="pop" style="animation-delay:1.32s" x="555" y="144" width="9" height="9" rx="2" fill="#0c3b26"/>
+<rect class="pop" style="animation-delay:1.35s" x="566" y="78" width="9" height="9" rx="2" fill="#11663f"/>
 <rect class="pop" style="animation-delay:1.35s" x="566" y="89" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:1.35s" x="566" y="100" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:1.35s" x="566" y="111" width="9" height="9" rx="2" fill="#161618"/>
@@ -357,8 +357,8 @@ text{font-family:ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,mon
 <rect class="pop" style="animation-delay:1.38s" x="577" y="78" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:1.38s" x="577" y="89" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:1.38s" x="577" y="100" width="9" height="9" rx="2" fill="#161618"/>
-<rect class="pop" style="animation-delay:1.38s" x="577" y="111" width="9" height="9" rx="2" fill="#8a1019"/>
-<rect class="pop" style="animation-delay:1.38s" x="577" y="122" width="9" height="9" rx="2" fill="#4a0d12"/>
+<rect class="pop" style="animation-delay:1.38s" x="577" y="111" width="9" height="9" rx="2" fill="#11663f"/>
+<rect class="pop" style="animation-delay:1.38s" x="577" y="122" width="9" height="9" rx="2" fill="#0c3b26"/>
 <rect class="pop" style="animation-delay:1.38s" x="577" y="133" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:1.38s" x="577" y="144" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:1.40s" x="588" y="78" width="9" height="9" rx="2" fill="#161618"/>
@@ -366,8 +366,8 @@ text{font-family:ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,mon
 <rect class="pop" style="animation-delay:1.40s" x="588" y="100" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:1.40s" x="588" y="111" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:1.40s" x="588" y="122" width="9" height="9" rx="2" fill="#161618"/>
-<rect class="pop" style="animation-delay:1.40s" x="588" y="133" width="9" height="9" rx="2" fill="#4a0d12"/>
-<rect class="pop" style="animation-delay:1.40s" x="588" y="144" width="9" height="9" rx="2" fill="#4a0d12"/>
+<rect class="pop" style="animation-delay:1.40s" x="588" y="133" width="9" height="9" rx="2" fill="#0c3b26"/>
+<rect class="pop" style="animation-delay:1.40s" x="588" y="144" width="9" height="9" rx="2" fill="#0c3b26"/>
 <rect class="pop" style="animation-delay:1.43s" x="599" y="78" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:1.43s" x="599" y="89" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:1.43s" x="599" y="100" width="9" height="9" rx="2" fill="#161618"/>
@@ -392,9 +392,9 @@ text{font-family:ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,mon
 <rect class="pop" style="animation-delay:1.48s" x="621" y="144" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:1.50s" x="632" y="78" width="9" height="9" rx="2" fill="#161618"/>
 <rect class="pop" style="animation-delay:1.50s" x="632" y="89" width="9" height="9" rx="2" fill="#161618"/>
-<rect class="pop" style="animation-delay:1.50s" x="632" y="100" width="9" height="9" rx="2" fill="#8a1019"/>
+<rect class="pop" style="animation-delay:1.50s" x="632" y="100" width="9" height="9" rx="2" fill="#1a9e5c"/>
 <text x="28" y="97" font-size="9.5" fill="#7d8590">Mon</text>
 <text x="28" y="119" font-size="9.5" fill="#7d8590">Wed</text>
 <text x="28" y="141" font-size="9.5" fill="#7d8590">Fri</text>
-<g class="fade" style="animation-delay:1.40s"><text x="669" y="96" font-size="22" font-weight="800" fill="#ff2b3a">1<tspan font-size="12" fill="#7d8590"> days</tspan></text><text x="669" y="114" font-size="10.5" fill="#7d8590">current streak</text></g>
-<g class="fade" style="animation-delay:1.60s"><text x="669" y="148" font-size="22" font-weight="800" fill="#ff2b3a">4<tspan font-size="12" fill="#7d8590"> days</tspan></text><text x="669" y="166" font-size="10.5" fill="#7d8590">longest streak</text></g></svg>
+<g class="fade" style="animation-delay:1.40s"><text x="669" y="96" font-size="22" font-weight="800" fill="#2fe28a">1<tspan font-size="12" fill="#7d8590"> days</tspan></text><text x="669" y="114" font-size="10.5" fill="#7d8590">current streak</text></g>
+<g class="fade" style="animation-delay:1.60s"><text x="669" y="148" font-size="22" font-weight="800" fill="#2fe28a">4<tspan font-size="12" fill="#7d8590"> days</tspan></text><text x="669" y="166" font-size="10.5" fill="#7d8590">longest streak</text></g></svg>
