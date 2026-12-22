@@ -12,7 +12,7 @@ text{font-family:ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,mon
 </style>
 <rect x="0.5" y="0.5" width="839" height="209" rx="10" fill="#0a0a0b" stroke="#1d1d20"/>
 
-<g class="fade" style="animation-delay:0.00s"><rect x="28" y="28" width="10" height="10" rx="1.5" fill="#ff2b3a"/><text x="46" y="38" font-size="15" font-weight="700" fill="#ededed">streak</text><text x="112.4" y="38" font-size="12.5" fill="#7d8590">git log --since=&#x27;1 year ago&#x27; --oneline | wc -l <tspan fill="#ededed">169</tspan></text></g>
+<g class="fade" style="animation-delay:0.00s"><rect x="28" y="28" width="10" height="10" rx="1.5" fill="#ff2b3a"/><text x="46" y="38" font-size="15" font-weight="700" fill="#ededed">streak</text><text x="112.4" y="38" font-size="12.5" fill="#7d8590">git log --since=&#x27;1 year ago&#x27; --oneline | wc -l <tspan fill="#ededed">170</tspan></text></g>
 <rect class="pop" style="animation-delay:0.20s" x="60" y="78" width="9" height="9" rx="2" fill="#161618"/>
 <text x="60" y="70" font-size="10" fill="#7d8590">Dec</text>
 <rect class="pop" style="animation-delay:0.20s" x="60" y="89" width="9" height="9" rx="2" fill="#161618"/>
