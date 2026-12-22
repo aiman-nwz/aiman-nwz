@@ -25,10 +25,14 @@ FONT = "ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace"
 
 THEMES = {
     "dark": {
-        "red": "#2fe28a", "ramp": ["#161618","#0c3b26","#11663f","#1a9e5c","#2fe28a"],
+        "bg": "#0a0a0b", "border": "#1d1d20", "text": "#ededed", "muted": "#7d8590",
+        "dim": "#3a3a3f", "red": "#2fe28a",
+        "ramp": ["#161618","#0c3b26","#11663f","#1a9e5c","#2fe28a"],
     },
     "light": {
-       "red": "#16894b", "ramp": ["#f1f1f3","#c6f0d9","#7fd6a6","#22a35e","#0b6b3a"],
+        "bg": "#ffffff", "border": "#e4e4e7", "text": "#1f2328", "muted": "#656d76",
+        "dim": "#d4d4d8", "red": "#16894b", 
+        "ramp": ["#f1f1f3","#c6f0d9","#7fd6a6","#22a35e","#0b6b3a"],
     },
 }
 
