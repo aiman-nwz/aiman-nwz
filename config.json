@@ -23,11 +23,8 @@
   "stack": [
     { "name": "Python",     "abbr": "Py",  "bg": "#3776AB", "fg": "#FFD43B" },
     { "name": "Java",       "abbr": "Jv",  "bg": "#E76F00", "fg": "#FFFFFF" },
-    { "name": "JavaScript", "abbr": "JS",  "bg": "#F7DF1E", "fg": "#111111" },
     { "name": "HTML",       "abbr": "5",   "bg": "#E34F26", "fg": "#FFFFFF" },
     { "name": "CSS",        "abbr": "3",   "bg": "#1572B6", "fg": "#FFFFFF" },
-    { "name": "React",      "abbr": "Re",  "bg": "#20232A", "fg": "#61DAFB" },
-    { "name": "Django",     "abbr": "dj",  "bg": "#092E20", "fg": "#44B78B" },
     { "name": "Git",        "abbr": "Git", "bg": "#F05032", "fg": "#FFFFFF" },
     { "name": "GitHub",     "abbr": "GH",  "bg": "#24292F", "fg": "#FFFFFF" },
     { "name": "VS Code",    "abbr": "VS",  "bg": "#007ACC", "fg": "#FFFFFF" },
