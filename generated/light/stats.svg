@@ -95,7 +95,7 @@ text{font-family:ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,mon
 <rect x="67" y="76" width="7.5" height="7.5" rx="1" fill="#0b6b3a"/>
 <rect x="76" y="76" width="7.5" height="7.5" rx="1" fill="#0b6b3a"/>
 </g>
-<text class="fade" style="animation-delay:0.90s" x="65.0" y="68" font-size="14" font-weight="800" fill="#1f2328" text-anchor="middle">139</text>
+<text class="fade" style="animation-delay:0.90s" x="65.0" y="68" font-size="14" font-weight="800" fill="#1f2328" text-anchor="middle">140</text>
 <text x="65.0" y="238" font-size="11" fill="#656d76" text-anchor="middle">commits</text>
 <g class="grow" style="animation-delay:0.42s">
 <rect x="120" y="211" width="7.5" height="7.5" rx="1" fill="#22a35e"/>
@@ -161,7 +161,7 @@ text{font-family:ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,mon
 <rect x="387" y="193" width="7.5" height="7.5" rx="1" fill="#0b6b3a"/>
 <rect x="396" y="193" width="7.5" height="7.5" rx="1" fill="#0b6b3a"/>
 </g>
-<text class="fade" style="animation-delay:1.38s" x="385.0" y="185" font-size="14" font-weight="800" fill="#1f2328" text-anchor="middle">6</text>
+<text class="fade" style="animation-delay:1.38s" x="385.0" y="185" font-size="14" font-weight="800" fill="#1f2328" text-anchor="middle">5</text>
 <text x="385.0" y="238" font-size="11" fill="#656d76" text-anchor="middle">repos</text>
 <rect class="pop" style="animation-delay:0.50s" x="470" y="66" width="12" height="12" rx="1.5" fill="#0b6b3a"/>
 <rect class="pop" style="animation-delay:0.51s" x="484" y="66" width="12" height="12" rx="1.5" fill="#0b6b3a"/>
@@ -217,15 +217,15 @@ text{font-family:ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,mon
 <rect class="pop" style="animation-delay:1.11s" x="484" y="136" width="12" height="12" rx="1.5" fill="#0b6b3a"/>
 <rect class="pop" style="animation-delay:1.12s" x="498" y="136" width="12" height="12" rx="1.5" fill="#0b6b3a"/>
 <rect class="pop" style="animation-delay:1.14s" x="512" y="136" width="12" height="12" rx="1.5" fill="#0b6b3a"/>
-<rect class="pop" style="animation-delay:1.15s" x="526" y="136" width="12" height="12" rx="1.5" fill="#22a35e"/>
-<rect class="pop" style="animation-delay:1.16s" x="540" y="136" width="12" height="12" rx="1.5" fill="#22a35e"/>
-<rect class="pop" style="animation-delay:1.17s" x="554" y="136" width="12" height="12" rx="1.5" fill="#22a35e"/>
-<rect class="pop" style="animation-delay:1.18s" x="568" y="136" width="12" height="12" rx="1.5" fill="#22a35e"/>
-<rect class="pop" style="animation-delay:1.20s" x="582" y="136" width="12" height="12" rx="1.5" fill="#22a35e"/>
-<rect class="pop" style="animation-delay:1.21s" x="596" y="136" width="12" height="12" rx="1.5" fill="#22a35e"/>
-<rect class="pop" style="animation-delay:1.22s" x="470" y="150" width="12" height="12" rx="1.5" fill="#22a35e"/>
-<rect class="pop" style="animation-delay:1.23s" x="484" y="150" width="12" height="12" rx="1.5" fill="#22a35e"/>
-<rect class="pop" style="animation-delay:1.24s" x="498" y="150" width="12" height="12" rx="1.5" fill="#22a35e"/>
+<rect class="pop" style="animation-delay:1.15s" x="526" y="136" width="12" height="12" rx="1.5" fill="#0b6b3a"/>
+<rect class="pop" style="animation-delay:1.16s" x="540" y="136" width="12" height="12" rx="1.5" fill="#0b6b3a"/>
+<rect class="pop" style="animation-delay:1.17s" x="554" y="136" width="12" height="12" rx="1.5" fill="#0b6b3a"/>
+<rect class="pop" style="animation-delay:1.18s" x="568" y="136" width="12" height="12" rx="1.5" fill="#0b6b3a"/>
+<rect class="pop" style="animation-delay:1.20s" x="582" y="136" width="12" height="12" rx="1.5" fill="#0b6b3a"/>
+<rect class="pop" style="animation-delay:1.21s" x="596" y="136" width="12" height="12" rx="1.5" fill="#0b6b3a"/>
+<rect class="pop" style="animation-delay:1.22s" x="470" y="150" width="12" height="12" rx="1.5" fill="#0b6b3a"/>
+<rect class="pop" style="animation-delay:1.23s" x="484" y="150" width="12" height="12" rx="1.5" fill="#0b6b3a"/>
+<rect class="pop" style="animation-delay:1.24s" x="498" y="150" width="12" height="12" rx="1.5" fill="#0b6b3a"/>
 <rect class="pop" style="animation-delay:1.26s" x="512" y="150" width="12" height="12" rx="1.5" fill="#22a35e"/>
 <rect class="pop" style="animation-delay:1.27s" x="526" y="150" width="12" height="12" rx="1.5" fill="#22a35e"/>
 <rect class="pop" style="animation-delay:1.28s" x="540" y="150" width="12" height="12" rx="1.5" fill="#22a35e"/>
@@ -246,25 +246,25 @@ text{font-family:ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,mon
 <rect class="pop" style="animation-delay:1.46s" x="470" y="178" width="12" height="12" rx="1.5" fill="#22a35e"/>
 <rect class="pop" style="animation-delay:1.47s" x="484" y="178" width="12" height="12" rx="1.5" fill="#22a35e"/>
 <rect class="pop" style="animation-delay:1.48s" x="498" y="178" width="12" height="12" rx="1.5" fill="#22a35e"/>
-<rect class="pop" style="animation-delay:1.50s" x="512" y="178" width="12" height="12" rx="1.5" fill="#7fd6a6"/>
-<rect class="pop" style="animation-delay:1.51s" x="526" y="178" width="12" height="12" rx="1.5" fill="#7fd6a6"/>
-<rect class="pop" style="animation-delay:1.52s" x="540" y="178" width="12" height="12" rx="1.5" fill="#7fd6a6"/>
-<rect class="pop" style="animation-delay:1.53s" x="554" y="178" width="12" height="12" rx="1.5" fill="#7fd6a6"/>
-<rect class="pop" style="animation-delay:1.54s" x="568" y="178" width="12" height="12" rx="1.5" fill="#7fd6a6"/>
-<rect class="pop" style="animation-delay:1.56s" x="582" y="178" width="12" height="12" rx="1.5" fill="#7fd6a6"/>
-<rect class="pop" style="animation-delay:1.57s" x="596" y="178" width="12" height="12" rx="1.5" fill="#7fd6a6"/>
-<rect class="pop" style="animation-delay:1.58s" x="470" y="192" width="12" height="12" rx="1.5" fill="#7fd6a6"/>
-<rect class="pop" style="animation-delay:1.59s" x="484" y="192" width="12" height="12" rx="1.5" fill="#7fd6a6"/>
-<rect class="pop" style="animation-delay:1.60s" x="498" y="192" width="12" height="12" rx="1.5" fill="#7fd6a6"/>
-<rect class="pop" style="animation-delay:1.62s" x="512" y="192" width="12" height="12" rx="1.5" fill="#7fd6a6"/>
-<rect class="pop" style="animation-delay:1.63s" x="526" y="192" width="12" height="12" rx="1.5" fill="#7fd6a6"/>
-<rect class="pop" style="animation-delay:1.64s" x="540" y="192" width="12" height="12" rx="1.5" fill="#7fd6a6"/>
-<rect class="pop" style="animation-delay:1.65s" x="554" y="192" width="12" height="12" rx="1.5" fill="#7fd6a6"/>
+<rect class="pop" style="animation-delay:1.50s" x="512" y="178" width="12" height="12" rx="1.5" fill="#22a35e"/>
+<rect class="pop" style="animation-delay:1.51s" x="526" y="178" width="12" height="12" rx="1.5" fill="#22a35e"/>
+<rect class="pop" style="animation-delay:1.52s" x="540" y="178" width="12" height="12" rx="1.5" fill="#22a35e"/>
+<rect class="pop" style="animation-delay:1.53s" x="554" y="178" width="12" height="12" rx="1.5" fill="#22a35e"/>
+<rect class="pop" style="animation-delay:1.54s" x="568" y="178" width="12" height="12" rx="1.5" fill="#22a35e"/>
+<rect class="pop" style="animation-delay:1.56s" x="582" y="178" width="12" height="12" rx="1.5" fill="#22a35e"/>
+<rect class="pop" style="animation-delay:1.57s" x="596" y="178" width="12" height="12" rx="1.5" fill="#22a35e"/>
+<rect class="pop" style="animation-delay:1.58s" x="470" y="192" width="12" height="12" rx="1.5" fill="#22a35e"/>
+<rect class="pop" style="animation-delay:1.59s" x="484" y="192" width="12" height="12" rx="1.5" fill="#22a35e"/>
+<rect class="pop" style="animation-delay:1.60s" x="498" y="192" width="12" height="12" rx="1.5" fill="#22a35e"/>
+<rect class="pop" style="animation-delay:1.62s" x="512" y="192" width="12" height="12" rx="1.5" fill="#22a35e"/>
+<rect class="pop" style="animation-delay:1.63s" x="526" y="192" width="12" height="12" rx="1.5" fill="#22a35e"/>
+<rect class="pop" style="animation-delay:1.64s" x="540" y="192" width="12" height="12" rx="1.5" fill="#22a35e"/>
+<rect class="pop" style="animation-delay:1.65s" x="554" y="192" width="12" height="12" rx="1.5" fill="#22a35e"/>
 <rect class="pop" style="animation-delay:1.66s" x="568" y="192" width="12" height="12" rx="1.5" fill="#7fd6a6"/>
 <rect class="pop" style="animation-delay:1.68s" x="582" y="192" width="12" height="12" rx="1.5" fill="#7fd6a6"/>
 <rect class="pop" style="animation-delay:1.69s" x="596" y="192" width="12" height="12" rx="1.5" fill="#7fd6a6"/>
 <text x="470" y="224" font-size="11" fill="#656d76">languages</text>
-<g class="fade" style="animation-delay:1.20s"><rect x="630" y="65" width="10" height="10" rx="1.5" fill="#0b6b3a"/><text x="648" y="74" font-size="12" fill="#1f2328">HTML</text><text x="812" y="74" font-size="12" fill="#656d76" text-anchor="end">53.8%</text></g>
-<g class="fade" style="animation-delay:1.30s"><rect x="630" y="89" width="10" height="10" rx="1.5" fill="#22a35e"/><text x="648" y="98" font-size="12" fill="#1f2328">CSS</text><text x="812" y="98" font-size="12" fill="#656d76" text-anchor="end">29.1%</text></g>
-<g class="fade" style="animation-delay:1.40s"><rect x="630" y="113" width="10" height="10" rx="1.5" fill="#7fd6a6"/><text x="648" y="122" font-size="12" fill="#1f2328">Python</text><text x="812" y="122" font-size="12" fill="#656d76" text-anchor="end">16.9%</text></g>
+<g class="fade" style="animation-delay:1.20s"><rect x="630" y="65" width="10" height="10" rx="1.5" fill="#0b6b3a"/><text x="648" y="74" font-size="12" fill="#1f2328">HTML</text><text x="812" y="74" font-size="12" fill="#656d76" text-anchor="end">63.0%</text></g>
+<g class="fade" style="animation-delay:1.30s"><rect x="630" y="89" width="10" height="10" rx="1.5" fill="#22a35e"/><text x="648" y="98" font-size="12" fill="#1f2328">CSS</text><text x="812" y="98" font-size="12" fill="#656d76" text-anchor="end">34.1%</text></g>
+<g class="fade" style="animation-delay:1.40s"><rect x="630" y="113" width="10" height="10" rx="1.5" fill="#7fd6a6"/><text x="648" y="122" font-size="12" fill="#1f2328">Python</text><text x="812" y="122" font-size="12" fill="#656d76" text-anchor="end">2.8%</text></g>
 <g class="fade" style="animation-delay:1.50s"><rect x="630" y="137" width="10" height="10" rx="1.5" fill="#8c959f"/><text x="648" y="146" font-size="12" fill="#1f2328">JavaScript</text><text x="812" y="146" font-size="12" fill="#656d76" text-anchor="end">0.1%</text></g></svg>
