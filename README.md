@@ -30,8 +30,7 @@
 
 <p align="center">
   <a href="https://github.com/aiman-nwz"><img src="https://img.shields.io/badge/GitHub-0a0a0b?style=for-the-badge&logo=github&logoColor=ff2b3a" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0a0a0b?style=for-the-badge&logo=linkedin&logoColor=ff2b3a" alt="LinkedIn"></a>
-  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-0a0a0b?style=for-the-badge&logo=gmail&logoColor=ff2b3a" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/aiman-nwz"><img src="https://img.shields.io/badge/LinkedIn-0a0a0b?style=for-the-badge&logo=linkedin&logoColor=ff2b3a" alt="LinkedIn"></a>
 </p>
 
 <picture>
