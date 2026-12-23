@@ -13,7 +13,7 @@ text{font-family:ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,mon
 <rect x="0.5" y="0.5" width="839" height="111" rx="10" fill="#0a0a0b" stroke="#1d1d20"/>
 
 <text class="fade" style="animation-delay:0.10s" x="28" y="36" font-size="13" fill="#ededed"><tspan fill="#2fe28a">$</tspan> git push origin main</text>
-<text class="fade" style="animation-delay:0.40s" x="28" y="58" font-size="11.5" fill="#7d8590">Writing objects: 100% (173/173), done.</text>
+<text class="fade" style="animation-delay:0.40s" x="28" y="58" font-size="11.5" fill="#7d8590">Writing objects: 100% (176/176), done.</text>
 <rect class="pop" style="animation-delay:0.60s" x="28.0" y="72" width="9.4" height="12" rx="1.5" fill="#1a9e5c"/>
 <rect class="pop" style="animation-delay:0.64s" x="39.4" y="72" width="9.4" height="12" rx="1.5" fill="#2fe28a"/>
 <rect class="pop" style="animation-delay:0.67s" x="50.8" y="72" width="9.4" height="12" rx="1.5" fill="#2fe28a"/>
@@ -60,4 +60,4 @@ text{font-family:ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,mon
 <rect class="pop" style="animation-delay:2.10s" x="518.2" y="72" width="9.4" height="12" rx="1.5" fill="#2fe28a"/>
 <rect class="pop" style="animation-delay:2.14s" x="529.6" y="72" width="9.4" height="12" rx="1.5" fill="#2fe28a"/>
 <rect class="pop" style="animation-delay:2.18s" x="541.0" y="72" width="9.4" height="12" rx="1.5" fill="#1a9e5c"/>
-<text class="fade" style="animation-delay:2.80s" x="812" y="84" font-size="11" fill="#2fe28a" text-anchor="end">Everything up-to-date · 22 Dec 2026</text></svg>
+<text class="fade" style="animation-delay:2.80s" x="812" y="84" font-size="11" fill="#2fe28a" text-anchor="end">Everything up-to-date · 23 Dec 2026</text></svg>

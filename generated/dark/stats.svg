@@ -95,7 +95,7 @@ text{font-family:ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,mon
 <rect x="67" y="76" width="7.5" height="7.5" rx="1" fill="#2fe28a"/>
 <rect x="76" y="76" width="7.5" height="7.5" rx="1" fill="#2fe28a"/>
 </g>
-<text class="fade" style="animation-delay:0.90s" x="65.0" y="68" font-size="14" font-weight="800" fill="#ededed" text-anchor="middle">140</text>
+<text class="fade" style="animation-delay:0.90s" x="65.0" y="68" font-size="14" font-weight="800" fill="#ededed" text-anchor="middle">142</text>
 <text x="65.0" y="238" font-size="11" fill="#7d8590" text-anchor="middle">commits</text>
 <g class="grow" style="animation-delay:0.42s">
 <rect x="120" y="211" width="7.5" height="7.5" rx="1" fill="#1a9e5c"/>
@@ -134,7 +134,7 @@ text{font-family:ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,mon
 <rect x="147" y="157" width="7.5" height="7.5" rx="1" fill="#2fe28a"/>
 <rect x="156" y="157" width="7.5" height="7.5" rx="1" fill="#2fe28a"/>
 </g>
-<text class="fade" style="animation-delay:1.02s" x="145.0" y="149" font-size="14" font-weight="800" fill="#ededed" text-anchor="middle">28</text>
+<text class="fade" style="animation-delay:1.02s" x="145.0" y="149" font-size="14" font-weight="800" fill="#ededed" text-anchor="middle">29</text>
 <text x="145.0" y="238" font-size="11" fill="#7d8590" text-anchor="middle">PRs</text>
 <g class="grow" style="animation-delay:0.54s">
 </g>
@@ -264,7 +264,7 @@ text{font-family:ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,mon
 <rect class="pop" style="animation-delay:1.68s" x="582" y="192" width="12" height="12" rx="1.5" fill="#11663f"/>
 <rect class="pop" style="animation-delay:1.69s" x="596" y="192" width="12" height="12" rx="1.5" fill="#11663f"/>
 <text x="470" y="224" font-size="11" fill="#7d8590">languages</text>
-<g class="fade" style="animation-delay:1.20s"><rect x="630" y="65" width="10" height="10" rx="1.5" fill="#2fe28a"/><text x="648" y="74" font-size="12" fill="#ededed">HTML</text><text x="812" y="74" font-size="12" fill="#7d8590" text-anchor="end">63.0%</text></g>
-<g class="fade" style="animation-delay:1.30s"><rect x="630" y="89" width="10" height="10" rx="1.5" fill="#1a9e5c"/><text x="648" y="98" font-size="12" fill="#ededed">CSS</text><text x="812" y="98" font-size="12" fill="#7d8590" text-anchor="end">34.1%</text></g>
+<g class="fade" style="animation-delay:1.20s"><rect x="630" y="65" width="10" height="10" rx="1.5" fill="#2fe28a"/><text x="648" y="74" font-size="12" fill="#ededed">HTML</text><text x="812" y="74" font-size="12" fill="#7d8590" text-anchor="end">62.9%</text></g>
+<g class="fade" style="animation-delay:1.30s"><rect x="630" y="89" width="10" height="10" rx="1.5" fill="#1a9e5c"/><text x="648" y="98" font-size="12" fill="#ededed">CSS</text><text x="812" y="98" font-size="12" fill="#7d8590" text-anchor="end">34.2%</text></g>
 <g class="fade" style="animation-delay:1.40s"><rect x="630" y="113" width="10" height="10" rx="1.5" fill="#11663f"/><text x="648" y="122" font-size="12" fill="#ededed">Python</text><text x="812" y="122" font-size="12" fill="#7d8590" text-anchor="end">2.8%</text></g>
 <g class="fade" style="animation-delay:1.50s"><rect x="630" y="137" width="10" height="10" rx="1.5" fill="#e8e8e8"/><text x="648" y="146" font-size="12" fill="#ededed">JavaScript</text><text x="812" y="146" font-size="12" fill="#7d8590" text-anchor="end">0.1%</text></g></svg>
