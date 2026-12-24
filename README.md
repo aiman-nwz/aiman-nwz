@@ -19,7 +19,7 @@ studying  BSc Computing & IT (Software) @ The Open University
 year      2 of 3  ·  120 credits done  ·  graduating June 2028
 based     United Kingdom
 status    open to 2027 internships & placements
-motto     I build small, honest tools — and all my code is right here.
+motto     I build small, honest tools - and all my code is right here.
 ```
 
 ```console
