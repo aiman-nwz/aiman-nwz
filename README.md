@@ -66,8 +66,3 @@ PID   MODULE   NAME                                   STATUS
   <img src="https://streak-stats.demolab.com?user=aiman-nwz&background=0D1117&border=30363D&ring=7FFF6E&fire=7FFF6E&currStreakLabel=7FFF6E&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=30363D" alt="GitHub streak" />
 </p>
 
-```console
-aiman@ou:~$ contact --fastest
-→ email via aiman-nwz.dev/contact.html · replies within 2 working days
-aiman@ou:~$ █
-```
